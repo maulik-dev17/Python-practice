@@ -1,6 +1,5 @@
 # 🔹 Dataset 1: Users
-from functools import reduce
-
+# from functools import reduce
 
 # users = [
 #     {"id": 1, "name": "Harsh", "age": 22, "isActive": True, "salary": 30000},
