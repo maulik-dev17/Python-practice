@@ -451,3 +451,78 @@
 # d.make_sound()
 # c.make_sound()
 # b.make_sound()
+
+# Project 
+
+# Design a class BankAccount with the following:
+
+# 🔹 Attributes:
+# account_holder
+# balance (initial balance should be given while creating object)
+# transactions (store history of operations)
+
+# 🔹 Methods:
+# deposit(amount)
+# Add amount to balance
+# Reject if amount ≤ 0
+# withdraw(amount)
+# Deduct amount from balance
+# ❌ Do NOT allow withdrawal if:
+# amount ≤ 0
+# balance is insufficient
+# Maintain minimum balance ₹1000
+# check_balance()
+# Display current balance
+# show_transactions()
+# Show all deposits and withdrawals
+
+
+# class BankAccount:
+#     def __init__(self, account_holder, balance):
+#         self.account_holder = account_holder
+#         self.balance = balance
+#         self.transactions = []
+
+#     def deposit(self, amount):
+#         if amount <= 0:
+#             print("Invalid deposit amount!")
+#         else:
+#             self.balance += amount
+#             self.transactions.append("Deposited: ₹" + str(amount))
+#             print("Amount deposited successfully!")
+
+#     def withdraw(self, amount):
+#         if amount <= 0:
+#             print("Invalid withdrawal amount!")
+#         elif self.balance - amount < 1000:
+#             print("Insufficient balance! Minimum balance of ₹1000 must be maintained.")
+#         else:
+#             self.balance -= amount
+#             self.transactions.append("Withdrawn: ₹" + str(amount))
+#             print("Amount withdrawn successfully!")
+
+#     def check_balance(self):
+#         print("Account Holder:", self.account_holder)
+#         print("Current Balance: ₹", self.balance)
+
+#     def show_transactions(self):
+#         print("\nTransaction History:")
+
+#         if len(self.transactions) == 0:
+#             print("No transactions yet.")
+#         else:
+#             for transaction in self.transactions:
+#                 print(transaction)
+
+
+# # Creating object
+# b1 = BankAccount("Rahul", 50000)
+
+# b1.deposit(20000)
+# b1.withdraw(15000)
+# b1.withdraw(60000)
+# b1.deposit(-5000)
+
+# b1.check_balance()
+
+# b1.show_transactions()
