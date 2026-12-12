@@ -128,7 +128,113 @@
 # ADVANCED — Exercises 11–15
 
 # 11. Create a BankAccount class where the balance is private. Allow deposits and withdrawals using public methods.
+
+# class BankAccount:
+#     def __init__(self, balance):
+#         self.__balance = balance 
+
+#     def deposit(self, amount):
+#         if amount > 0:
+#            self.__balance += amount
+#            print("Deposits succesfull")
+#         else:
+#             print("Invaild amount")
+
+#     def withdrawals(self, amount):
+#         if 0 < amount <= self.__balance:
+#             self.__balance -= amount
+#             print("Withdrawals succefull")
+#         else:
+#             print("Insufficient balance or invalid amount")
+
+#     def get_balance(self):
+#         return self.__balance
+
+# account = BankAccount(50000)
+# account.deposit(5000)
+# account.withdrawals(15000)
+
+# print("Balance :", account.get_balance())
+
 # 12. Create a parent class Person with private variable __age. Try accessing it from a child class and understand the result.
+
+# class Person:
+#     def __init__(self, age):
+#         self.__age = age
+
+#     def get_age(self):
+#         return self.__age
+
+# class Student(Person):
+#     def show_age(self):
+#         print("Age:", self.get_age())
+
+# student = Student(21)
+# student.show_age()
+
 # 13. Create a class Employee with private salary and implement a public method to update salary.
+
+# class Employee:
+#     def __init__(self, salary):
+#         self.__salary = salary
+
+#     def update_salary(self, new_salary):
+#         if new_salary > 0:
+#             self.__salary = new_salary
+#             print("Salary update successfully")
+#         else:
+#             print("Invalid Salary")
+
+#     def get_salary(self):
+#         return self.__salary
+
+# employee = Employee(30000)
+# print("Old Salary :", employee.get_salary())
+# employee.update_salary(45000)
+# print("Updata Salary :", employee.get_salary())
+
 # 14. Create a class ATM with private PIN and balance. Allow users to withdraw money only after PIN verification.
+
+# class ATM:
+#     def __init__(self, pin, balance):
+#         self.__pin = pin
+#         self.__balance = balance
+
+#     def withdraw(self, entered_pin, amount):
+#         if entered_pin != self.__pin:
+#             print("Incorrect PIN")
+#             return
+#         if amount <= 0:
+#             print("Invalid withdrawl amount")
+#             return
+#         if amount > self.__balance:
+#             print("Insufficient balance")
+#             return
+
+#         self.__balance -= amount
+#         print("withdrawl successfully")
+#         print("Remaining balance:", self.__balance)
+
+# atm = ATM(1234, 100000)
+
+# atm.withdraw(1111, 2000)
+# atm.withdraw(1234, 30000)
+
 # 15. Create a class School with public, protected, and private data. Implement a child class that demonstrates their accessibility.
+
+# class School:
+#     def __init__(self):
+#         self.school_name = "ABC School"
+#         self._school_location = "Ahmedabad"
+#         self.__school_code = 101
+#     def get_school_code(self):
+#         return self.__school_code
+
+# class Student(School):
+#     def show_details(self):
+#         print("School:", self.school_name)
+#         print("Location:", self._school_location)
+#         print("School Code:", self.get_school_code())
+
+# student = Student()
+# student.show_details()        
