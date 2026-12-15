@@ -1,10 +1,92 @@
 # EASY — Exercises 1–5
 
 # 1. Create a parent class Animal with method sound(). Override it in Dog.
+
+# class Animal:
+#     def sound(self):
+#         print("Animal makes a sound")
+
+# class Dog(Animal):
+#     def sound(self):
+#         print("Dog barks")
+
+# animal = Animal()
+# dog = Dog()
+
+# animal.sound()
+# dog.sound()
+
 # 2. Create a parent class Vehicle with method start(). Override it in Car.
+
+# class Vehicle:
+#     def start(self):
+#         print("Vehicle is starting")
+
+# class Car(Vehicle):
+#     def start(self):
+#         print("Car engine is starting")
+
+
+# vehicle = Vehicle()
+# car = Car()
+
+# vehicle.start()
+# car.start()
+
 # 3. Create a parent class Person with method display(). Override it in Student.
+
+# class Person:
+#     def display(self):
+#         print("I am a person")
+
+# class Student(Person):
+#     def display(self):
+#         print("I am a student")
+
+# person = Person()
+# student = Student()
+
+# person.display()
+# student.display()
+
 # 4. Create a parent class Shape with method area(). Override it in Circle.
+
+# class Shape:
+#     def area(self):
+#         print("Calculating shape area")
+
+# class Circle(Shape):
+#     def __init__(self, radius):
+#         self.radius = radius
+
+#     def area(self):
+#         result = 3.14 * self.radius ** 2
+#         print("Circle Area:", result)
+
+# shape = Shape()
+# circle = Circle(5)
+
+# shape.area()
+# circle.area()
+
 # 5. Create a parent class Employee with method salary(). Override it in Manager.
+
+# class Employee:
+
+#     def salary(self):
+#         print("Employee salary: 20000")
+
+# class Manager(Employee):
+
+#     def salary(self):
+#         print("Manager salary: 50000")
+
+# employee = Employee()
+# manager = Manager()
+
+# employee.salary()
+# manager.salary()
+
 
 # MEDIUM — Exercises 6–10
 
