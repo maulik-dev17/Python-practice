@@ -1,0 +1,106 @@
+# Beginner level — Exercises 1–5
+# Beginner
+# Exercise 1: Create a CSV File
+# - Import the CSV module.
+# - Create a file called students.csv.
+# - Add three columns: ID, Name, and Age.
+# - Write five student records.
+# Exercise 2: Write a Single Row
+# - Create a CSV file called employees.csv.
+# - Add the header: ID, Name, Salary.
+# - Use writerow() to insert one employee record.
+# Exercise 3: Write Multiple Rows
+# - Create a CSV file containing product information.
+# - Add columns: Product_ID, Product_Name, Price.
+# - Use writerows() to insert at least ten products.
+# Exercise 4: Read CSV Data
+# - Create a CSV file containing five student records.
+# - Open it using the CSV module.
+# - Read the records.
+# - Display every row.
+# Exercise 5: Skip the Header
+# - Create a CSV file containing student information.
+# - Read the file using csv.reader().
+# - Skip the header row.
+# - Display only student records.
+# Intermediate level — Exercises 6–10
+# Intermediate
+# Exercise 6: Calculate Total Salary
+# - Create an employee CSV file.
+# - Store employee names and salaries.
+# - Read all records.
+# - Calculate the total salary.
+# - Display the result.
+# Exercise 7: Find the Highest Salary
+# - Create a CSV file containing at least ten employees.
+# - Read employee records.
+# - Find the employee with the highest salary.
+# - Display their name and salary.
+# Exercise 8: Filter Products
+# - Create a CSV file containing product names and prices.
+# - Ask the user to enter a maximum price.
+# - Display only products whose prices are below that amount.
+# Exercise 9: Append New Records
+# - Create a CSV file containing student information.
+# - Ask the user to enter a new student record.
+# - Append the record without deleting existing data.
+# - Display all records.
+# Exercise 10: Update CSV Data
+# - Create an employee CSV file.
+# - Ask the user for an employee ID.
+# - Update that employee's salary.
+# - Preserve all other employee records.
+# Advanced level — Exercises 11–15
+# Advanced
+# Exercise 11: CSV Data Analysis
+
+# Create a sales CSV file.
+
+# Columns:
+# - Product
+# - Quantity
+# - Price
+# - Total
+# Requirements:
+# - Read all records.
+# - Calculate total sales.
+# - Find the highest-selling product by revenue.
+# - Calculate average sales.
+# - Display a summary report.
+# Exercise 12: CSV Data Cleaning
+
+# Create a CSV file containing:
+# - Missing values.
+# - Duplicate records.
+# - Extra spaces.
+# - Incorrect data formats.
+# Requirements:
+# - Remove duplicate records.
+# - Clean extra spaces.
+# - Identify missing values.
+# - Validate numeric fields.
+# - Save cleaned data into a new CSV file.
+# Exercise 13: CSV Sorting System
+# - Create an employee CSV file.
+# - Sort employees by salary.
+# - Sort employees alphabetically by name.
+# - Save both results into separate CSV files.
+# Exercise 14: Merge CSV Files
+# - Create two CSV files containing student records.
+# - Read both files.
+# - Combine their records.
+# - Avoid duplicate student IDs.
+# - Save the combined data into merged_students.csv.
+# Exercise 15: Inventory Management System
+
+# Build an inventory management application using CSV.
+
+# Requirements:
+# - Add products.
+# - Display products.
+# - Search products by ID.
+# - Update product quantities.
+# - Update product prices.
+# - Delete products.
+# - Calculate total inventory value.
+# - Store all data permanently in a CSV file.
